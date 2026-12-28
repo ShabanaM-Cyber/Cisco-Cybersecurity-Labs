@@ -43,10 +43,6 @@ Use code with caution.Once you update your GitHub README text with this layout, 
 
 ## Course 2: Networking Basics
 
----
-
-## Course 2: Networking Basics
-
 # Lab 3: Configure & Secure a Home Wireless Network (Cisco Packet Tracer)
 
 ### Objective
